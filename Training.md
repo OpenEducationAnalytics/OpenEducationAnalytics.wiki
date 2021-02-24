@@ -1,4 +1,4 @@
-# Training Resources
+# Resources from Microsoft Learn
 | Resource | Description |
 | --------------- | --------------- |
 | [Azure Fundamentals part 1](https://docs.microsoft.com/en-us/learn/paths/az-900-describe-cloud-concepts/) | Azure fundamentals is a six-part series that teaches you basic cloud concepts, provides a streamlined overview of many Azure services, and guides you with hands-on exercises to deploy your very first services for free. | 
