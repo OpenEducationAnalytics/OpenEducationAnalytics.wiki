@@ -1,0 +1,1 @@
+[Use Azure CLI effectively](https://docs.microsoft.com/en-us/cli/azure/use-cli-effectively)
