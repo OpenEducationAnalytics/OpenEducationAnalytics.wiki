@@ -8,4 +8,7 @@ We are using "oea" as the abbreviation for Open Edu Analytics throughout the nam
 * It's small. It could be more explicit if made longer, but this would reduce the number of available characters available for other aspects of the name.
 * It's lowercase because synapse workspace names are restricted to lowercase. Most other resources are not restricted to lowercase, but for consistency we're using lowercase for all resources.
 
+Many organizations have their own established naming convention that they need to follow.\
+Those needing to specify a custom naming convention can make changes to [set_names.sh](https://github.com/microsoft/OpenEduAnalytics/blob/main/set_names.sh), which is sourced by setup process, and the provisioned Azure resources will be named as specified. 
+
 ### Use of cloudshell and bash
