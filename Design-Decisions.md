@@ -12,3 +12,7 @@ Many organizations have their own established naming convention that they need t
 Those needing to specify a custom naming convention can make changes to [set_names.sh](https://github.com/microsoft/OpenEduAnalytics/blob/main/set_names.sh), which is sourced by setup process, and the provisioned Azure resources will be named as specified. 
 
 ### Use of cloudshell and bash
+Using cloudshell allows for a setup experience that is more consistent across customers and doesn't require a specific developer environment.
+
+Using bash instead of PowerShell has been mostly about preference. This may be ported to PowerShell if the community has a strong preference for it.
+
